@@ -1,5 +1,6 @@
-### Some supporting material:
-**Tutoriais**:
+## Some supporting material:
+
+###Tutoriais:
 
 https://learn.adafruit.com/reverse-engineering-a-bluetooth-low-energy-light-bulb/sniff-protocol
 
@@ -26,5 +27,18 @@ https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.sdk5.
 
 https://devzone.nordicsemi.com/tutorials/b/getting-started/posts/debugging-with-real-time-terminal
 
+### Pin Specification
+
+Pin	GPIO	Recommended usage
+27	P0.22	Low drive, low frequency I/O only.
+28	P0.23
+29	P0.24
+37	P0.25
+38	P0.26
+39	P0.27
+40	P0.28
+41	P0.29
+42	P0.30
+43	P0.31
 
 
