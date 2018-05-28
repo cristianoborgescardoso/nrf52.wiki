@@ -49,6 +49,7 @@ Recommended usage: Low drive, low frequency I/O only.
 
 
 ```C
+//pca10040.h
 // Arduino board mappings
 #define ARDUINO_SCL_PIN             27    // SCL signal pin
 #define ARDUINO_SDA_PIN             26    // SDA signal pin
