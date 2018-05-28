@@ -48,7 +48,7 @@ Recommended usage: Low drive, low frequency I/O only.
 | 43      | P0.31 |
 
 
-```
+```C
 // Arduino board mappings
 #define ARDUINO_SCL_PIN             27    // SCL signal pin
 #define ARDUINO_SDA_PIN             26    // SDA signal pin
