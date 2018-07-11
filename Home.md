@@ -2,7 +2,7 @@
 
 ### Wiki Content
 
-* [[Command line flash]]
+* [[Building your setup]]
 * [[GPIO pin mapping]]
 * [[Write and read data at UICR]]
 
