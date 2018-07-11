@@ -1,5 +1,11 @@
 ## Some supporting material:
 
+### Wiki Content
+
+[[GPIO Pin Specification]]
+
+
+
 ###Setup Configuration:
 Windows
 Cygwin Dependency for libxml http://anythingsimple.blogspot.com/2010/04/install-lxml-on-cygwin.html:
@@ -35,4 +41,3 @@ https://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.sdk5.
 
 https://devzone.nordicsemi.com/tutorials/b/getting-started/posts/debugging-with-real-time-terminal
 
-# [[Pin-Specification]]
