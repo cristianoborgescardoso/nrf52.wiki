@@ -16,7 +16,7 @@ GNU_VERSION := 5.4
 GNU_PREFIX := arm-none-eabi
 ```
 * Download and install [nRF5x-Command-Line-Tools-Win32](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF52832)
-* Download and install Cygwin
+* Download and install [Cygwin](https://www.cygwin.com/)
 * * Select the dependences below:
 `gcc-core`
 `gcc-g++`
