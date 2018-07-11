@@ -1,6 +1,7 @@
 This page describes the MACROS associated with the GPIO pins of NRF52 board.
 
 Recommended usage: Low drive, low frequency I/O only.
+
 | Pin           | GPIO        |
 | ------------- |-------------|
 | 27      | P0.22 |
