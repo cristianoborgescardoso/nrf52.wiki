@@ -6,11 +6,6 @@
 * [[GPIO pin mapping]]
 * [[Write and read data at UICR]]
 
-### Setup Configuration:
-Windows
-Cygwin Dependency for libxml http://anythingsimple.blogspot.com/2010/04/install-lxml-on-cygwin.html:
-`libxml2, libxml2-devel, libxslt, libxslt-devel, python-libxml2, python-libxslt`
-
 ### Tutoriais:
 
 https://learn.adafruit.com/reverse-engineering-a-bluetooth-low-energy-light-bulb/sniff-protocol
