@@ -1,6 +1,6 @@
 This page describes the MACROS associated with the GPIO pins of NRF52 board.
 
-Recommended usage: Low drive, low frequency I/O only.
+From: [Infocenter](http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52840.ps%2Fuicr.html&resultof=%22UICR%22%20%22uicr%22%20).
 
 | Pin           | GPIO        |
 | ------------- |-------------|
