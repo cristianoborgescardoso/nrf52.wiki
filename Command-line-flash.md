@@ -1,1 +1,1 @@
-# Download and install Cygwin
+1. Download and install Cygwin
