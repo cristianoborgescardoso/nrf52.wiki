@@ -18,3 +18,50 @@ Writing.
 $ nrfjprog -f NRF52 --memrd 0x10001014 --n 4
 0x10001014: FACEB00C                              |....|
 ```
+## Reading a UICR register on NRF52 project
+```c
+//from: https://devzone.nordicsemi.com/f/nordic-q-a/34262/system-reset-after-uicr-erase-and-write-leads-to-system-off/131879#131879  
+void updateUICR(void)
+{       
+	//Storage buffers and variables to hold the UICR register content
+	printf("Storage buffers and variables to hold the UICR register content\n");
+	static uint32_t uicr_buffer[59]    = {0x00000000};
+	static uint32_t pselreset_0        = 0x00000000;
+	static uint32_t pselreset_1        = 0x00000000;
+	static uint32_t approtect          = 0x00000000;
+	static uint32_t nfcpins            = 0x00000000;
+	
+
+	//CRITICAL_REGION_ENTER();
+	//Read and buffer UICR register content prior to erase 
+	printf("Read and buffer UICR register content prior to erase\n");
+	uint32_t uicr_address = 0x10001014;
+
+	for(int i = 0; i < sizeof(uicr_buffer); i++)
+	{
+		uicr_buffer[i] = *(uint32_t *)uicr_address; 
+		while (NRF_NVMC->READY == NVMC_READY_READY_Busy){}
+		//Set UICR address to the next register
+		uicr_address += 0x04;
+	}
+  
+	pselreset_0 = NRF_UICR->PSELRESET[0];
+	pselreset_1 = NRF_UICR->PSELRESET[1];
+	approtect   = NRF_UICR->APPROTECT;
+	nfcpins     = NRF_UICR->NFCPINS;
+	
+
+	uicr_address = 0x10001014;
+	for(int j = 0; j<sizeof(uicr_buffer); j++)
+	{
+		printf("Register: '%x' = '%x'\n",uicr_address, uicr_buffer[j]);nrf_delay_ms(100);
+		if(uicr_buffer[j] != 0xFFFFFFFF)
+		{
+			//NOT Erased
+		}
+		//Set UICR address to the next register
+		uicr_address += 0x04;  
+	}
+   // CRITICAL_REGION_EXIT();
+}
+```
