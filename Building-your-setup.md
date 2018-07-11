@@ -6,7 +6,7 @@ The softwares listed below will be necessary to compile and flash the applicatio
 There is as configuration on NRF-SDK library, that specify the location of the **gcc-arm-none-eabi**, you should edit the file:
 `nRF5_SDK_x.x.x/components/toolchain/gcc/Makefile.windows `
 
-and insert the address and version of the gcc-arm... installed on your computer 
+and insert the **address **and **version ** of the gcc-arm... installed on your computer 
 
 ```sh
 #GNU_INSTALL_ROOT := C:/Program Files (x86)/GNU Tools ARM Embedded/4.9 2015q3/bin/
