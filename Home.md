@@ -2,7 +2,7 @@
 
 ### Wiki Content
 
-[[GPIO Pin Specification]]
+[[GPIO pin mapping]]
 
 [[Write and read data at UICR]]
 
