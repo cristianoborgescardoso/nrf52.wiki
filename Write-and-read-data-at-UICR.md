@@ -54,7 +54,7 @@ void updateUICR(void)
 	uicr_address = 0x10001014;
 	for(int j = 0; j<sizeof(uicr_buffer); j++)
 	{
-		printf("Register: '%x' = '%x'\n",uicr_address, uicr_buffer[j]);nrf_delay_ms(100);
+		printf("Register: '%x' = '%x'\n",uicr_address, uicr_buffer[j]);nrf_delay_ms(10);
 		if(uicr_buffer[j] != 0xFFFFFFFF)
 		{
 			//NOT Erased
