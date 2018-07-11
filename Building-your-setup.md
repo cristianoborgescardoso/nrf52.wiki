@@ -17,9 +17,13 @@ GNU_PREFIX := arm-none-eabi
 ```
 * Download and install [nRF5x-Command-Line-Tools-Win32](https://www.nordicsemi.com/eng/Products/Bluetooth-low-energy/nRF52832)
 * Download and install [Cygwin](https://www.cygwin.com/)
-* * Select the dependences below:
+* Dependences required by Nordic SDK:
 `gcc-core`
 `gcc-g++`
 `libgcc1`
 `make`
+* Dependences required by [libxml](http://anythingsimple.blogspot.com/2010/04/install-lxml-on-cygwin.html):
+`libxml2, libxml2-devel, libxslt, libxslt-devel, python-libxml2, python-libxslt`
+
+
 
