@@ -13,8 +13,8 @@ and insert the address and version of the gcc-arm... installed on your computer
 GNU_INSTALL_ROOT := /cygdrive/d/windows_app/5.4 2016q3/bin/
 #GNU_VERSION := 4.9.3
 GNU_VERSION := 5.4
-GNU_PREFIX := arm-none-eabi```
-
+GNU_PREFIX := arm-none-eabi
+```
 * Download and install [nRF5x-Command-Line-Tools-Win32](https://www.nordicsemi.com/eng/nordic/Products/nRF51822/nRF5x-Command-Line-Tools-Win32/33444)
 * Download and install Cygwin
 * * Select the dependences below:
