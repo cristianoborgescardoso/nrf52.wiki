@@ -2,9 +2,9 @@
 
 ### Wiki Content
 
-[[GPIO pin mapping]]
-
-[[Write and read data at UICR]]
+* [[Command line flash]]
+* [[GPIO pin mapping]]
+* [[Write and read data at UICR]]
 
 ### Setup Configuration:
 Windows
