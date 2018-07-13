@@ -27,7 +27,7 @@ Storing data in uicr.txt.
 ## Reading a UICR register on NRF52 project
 ```c
 //from: https://devzone.nordicsemi.com/f/nordic-q-a/34262/system-reset-after-uicr-erase-and-write-leads-to-system-off/131879#131879  
-void updateUICR(void)
+void readUICR(void)
 {       
 	//Storage buffers and variables to hold the UICR register content
 	printf("Storage buffers and variables to hold the UICR register content\n");
