@@ -1,4 +1,5 @@
 ##Useful information
+
 [Reference Manual](http://infocenter.nordicsemi.com/pdf/nRF52832_OPS_v0.6.3.pdf)
 
 ## Erase UICR
