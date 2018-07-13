@@ -1,6 +1,6 @@
 ## Erase UICR
 
-* If the area to write is not erased is necessary erase it before write.
+* If the area to write is not erased is necessary erase it before writing.
 ```sh
 $ nrfjprog -f NRF52 --eraseuicr
 Erasing code and UICR flash areas.
@@ -60,7 +60,7 @@ void readUICR(void)
 	uicr_address = 0x10001014;
 	for(int j = 0; j<sizeof(uicr_buffer); j++)
 	{
-		printf("Register: '%x' = '%x'\n",uicr_address, uicr_buffer[j]);nrf_delay_ms(10);
+		printf("Register: '%x' = '%x'\n",uicr_address, uicr_buffer[j]);nrf_delay_ms(10);//without this delay the serial print will not work properly
 		if(uicr_buffer[j] != 0xFFFFFFFF)
 		{
 			//NOT Erased
