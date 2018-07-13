@@ -1,3 +1,6 @@
+##Useful information
+[Reference Manual](http://infocenter.nordicsemi.com/pdf/nRF52832_OPS_v0.6.3.pdf)
+
 ## Erase UICR
 
 * If the area to write is not erased is necessary erase it before writing.
