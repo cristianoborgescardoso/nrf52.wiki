@@ -74,3 +74,6 @@ void readUICR(void)
    // CRITICAL_REGION_EXIT();
 }
 ```
+
+## UCIR Memory Range
+![Memory Map](C:\Users\Cristiano\Desktop\memory_map.PNG)
