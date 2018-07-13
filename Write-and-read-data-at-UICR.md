@@ -19,7 +19,7 @@ $ nrfjprog -f NRF52 --memrd 0x10001014 --n 4
 0x10001014: FACEB00C                              |....|
 ```
 ## Reading all UICR registers and storing the output in a file
-```sh
+```
 $ nrfjprog -f NRF52 --readuicr uicr.txt
 Reading UICR.
 Storing data in uicr.txt.
