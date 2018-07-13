@@ -18,6 +18,12 @@ Writing.
 $ nrfjprog -f NRF52 --memrd 0x10001014 --n 4
 0x10001014: FACEB00C                              |....|
 ```
+## Reading a UICR register
+```sh
+$ nrfjprog -f NRF52 --readuicr uicr.txt
+Reading UICR.
+Storing data in uicr.txt.
+```
 ## Reading a UICR register on NRF52 project
 ```c
 //from: https://devzone.nordicsemi.com/f/nordic-q-a/34262/system-reset-after-uicr-erase-and-write-leads-to-system-off/131879#131879  
