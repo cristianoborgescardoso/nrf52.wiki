@@ -1,5 +1,7 @@
 ## Useful information
-[Reference Manual](http://infocenter.nordicsemi.com/pdf/nRF52832_OPS_v0.6.3.pdf)
+UICR — User information configuration registers
+[Reference Manual](http://infocenter.nordicsemi.com/index.jsp?topic=%2Fcom.nordic.infocenter.nrf52840.ps%2Fuicr.html&anchor=register.CUSTOMER-0-31)
+[Reference Manual in PDF](http://infocenter.nordicsemi.com/pdf/nRF52832_OPS_v0.6.3.pdf)
 
 ## Erase UICR
 
