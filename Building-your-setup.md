@@ -22,6 +22,7 @@ GNU_PREFIX := arm-none-eabi
 `gcc-g++`
 `libgcc1`
 `make`
+`bc`
 * Dependences required by [libxml](http://anythingsimple.blogspot.com/2010/04/install-lxml-on-cygwin.html):
 `libxml2, libxml2-devel, libxslt, libxslt-devel, python-libxml2, python-libxslt`
 
