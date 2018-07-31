@@ -1,8 +1,8 @@
 ## Overview
-The sensors are described in 2 files: [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml and devices.h. Both files contain the same information.
+The sensors are described in 2 files: [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml) and devices.h. Both files contain the same information.
 When an edition will be necessary, be sure that you will edit both files.
 
-## Editing [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml
+## Editing [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
 
 **NOTE:** YOU SHOULD MAKE THE SAME CHANGES IN **devices.h**
 To update a information on devices.xml proceed as described below:
