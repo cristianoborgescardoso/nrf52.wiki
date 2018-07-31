@@ -6,3 +6,6 @@ To update a information on devices.xml proceed as described below:
 2. Run the script 'generateNewJavaClasses.sh'
 3. Recompile the project
 4. (i)Open the project UICRFillerTool on NetBeans8.2, in left side, (ii)browse through the Files tab, (iii)right click in on 'build.xml' file, (iv) RunTarget>Other Targets>package-for-release
+
+https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/image/memory_map.PNG
+[[https://https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/image/memory_map.PNG|alt=octocat]]
