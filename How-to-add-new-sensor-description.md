@@ -6,7 +6,7 @@ When an edition will be necessary, be sure that you will edit both files.
 
 [Contribution guidelines for this project](nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
 
-[a link]https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
+[a link](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
 
 **NOTE:** YOU SHOULD MAKE THE SAME CHANGES IN **devices.h**
 To update a information on devices.xml proceed as described below:
