@@ -10,7 +10,8 @@ To update a information on devices.xml proceed as described below:
 3. Recompile the project
 4. (i)Open the project UICRFillerTool on NetBeans8.2, in left side, (ii)browse through the Files tab, (iii)right click in on 'build.xml' file, (iv) RunTarget>Other Targets>package-for-release. As shown in the image below:
 
-[[cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
+|alt=octocat]]
 
 **NOTE** YOU SHOULD MAKE THE SAME CHANGES IN devices.h
 
