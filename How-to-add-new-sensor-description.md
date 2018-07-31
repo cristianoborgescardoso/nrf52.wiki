@@ -3,6 +3,9 @@ The sensors are described in 2 files: devices.xml and devices.h. Both files cont
 When an edition will be necessary, be sure that you will edit both files.
 
 ## Editing devices.xml
+
+[Contribution guidelines for this project](nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
+
 **NOTE:** YOU SHOULD MAKE THE SAME CHANGES IN **devices.h**
 To update a information on devices.xml proceed as described below:
 1. Do the necessary changes
