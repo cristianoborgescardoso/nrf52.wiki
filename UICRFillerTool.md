@@ -21,7 +21,12 @@ Each combobox correspond to a GPIO port on the NRF52 SDK.
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_3.PNG|alt=octocat]]
 
-## Configuring the devices on GPIO ports
+## Configuring the devices on GPIO ports of the NRF52 SDK
+
+The configuration of the GPIO ports of the NRF52 SDK is so intuitive as it looks like. Each combobox in the UICRFillerTool correspond to a GPIO port, so just turn **Enable** the first combobox to enable the configuration of that port on the NRF52 SDK. When a GPIO port is enabled, and now you can select the type of the device that will be attached on this port.
+
+The device can be a **input device**, like a sensor, or a **output device** like a relay. Again, just select the description correspondent to the sensor attached on that GPIO port.
+
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_4.PNG|alt=octocat]]
 
