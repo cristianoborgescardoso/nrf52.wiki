@@ -18,7 +18,7 @@ To open the project on NetBeans go to menu: _File>Open Project_, as shown below:
 
 Then Open the file:
 
-[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_open_2.png|alt=octocat]]
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_open_2.PNG|alt=octocat]]
 
 
 
