@@ -6,11 +6,20 @@ $ java -jar release/UICRFillerTool.jar
 ```
 ## Searching the file devices.xml
 
-[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_1.PNG|alt=octocat]]
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_2.PNG|alt=octocat]]
+
+## Opening the file devices.xml, to configure the UICRFillerTool
+
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_3.PNG|alt=octocat]]
 
 ## Configuring the devices on GPIO ports
 
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_4.PNG|alt=octocat]]
+
 ## Flashing Board
+
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_5.PNG|alt=octocat]]
+
 
 Log Example: 
 
