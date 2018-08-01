@@ -1,10 +1,16 @@
 ## Introduction
 
-The [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar) is a tool to fill, or set, information about the devices, usually sensors and relays, connected to an NRF52 SDK or NRF52832 board. 
+The [UICRFillerTool](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar) is a tool, implemented in Java, to fill, or set, information about the devices, usually sensors and relays, connected to an NRF52 SDK or NRF52832 board. 
 
 The information configurated by UICRFillerTool will be parsed and stored on the UICR registers (User information configuration registers), these registers corresponds to a memory area, or a memory range, separated from the memory range used by an application running on the NRF52 boards. So you can flash a new application on the NRF52 board and it will not change the information stored in the UICR and vice-versa.
 
 More information about UICR can be found on [[Write and read data at UICR]].
+
+## Development Environment
+
+This tool was developed using the NetBeans 8.2 and JDK 8 on Windows OS, to keep the compatibility the same installation file used during the development is stored in google drive and can be downloaded using the following link: [jdk-8u111-nb-8_2-windows-x64](https://drive.google.com/open?id=11sJU0HvNBOC6TOL7yo-psUUZ_wN5LVrm)
+
+The reason to use the Windows OS is that there are too many tools used to program, configure and profiling the NRF52 boards are avaliable to Windows OS, acctually, by my experience in Widows is fast to start the development on that boards. I tryed many times using Ubunt, but some problems that I faced make me forget that idea.
 
 ## Running the UICRFillerTool
 
