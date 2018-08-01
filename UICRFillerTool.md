@@ -1,6 +1,6 @@
 ## Runnig the UICRFillerTool
 
-run the file UICRFillerTool.jar
+run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
 ```sh
 $ java -jar release/UICRFillerTool.jar
 ```
