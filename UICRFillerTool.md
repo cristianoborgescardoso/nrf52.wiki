@@ -1,18 +1,3 @@
-= Document Title
-:toc:
-Next, you need to set the toc-placement attribute to preamble or unset the attribute.
-
-= Document Title
-:toc:
-:toc-placement: preamble
-If you choose preamble, the table of contents will be rendered under the preamble but before the first section. If you unset the attribute instead, you will need to place the table of contents in the document manually using the toc::[] block macro.
-
-= Document Title
-:toc:
-:toc-placement!:
-
-toc::[]
-
 ## Running the UICRFillerTool
 
 run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
