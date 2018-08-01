@@ -16,10 +16,13 @@ $ java -jar release/UICRFillerTool.jar
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_4.PNG|alt=octocat]]
 
-## Flashing Board
+## Visualising the board
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_5.PNG|alt=octocat]]
 
+## Flashing Board
+
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_6.PNG|alt=octocat]]
 
 Log Example: 
 
