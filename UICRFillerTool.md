@@ -1,8 +1,16 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
+= Document Title
+:toc:
+Next, you need to set the toc-placement attribute to preamble or unset the attribute.
 
-# Table of Contents
+= Document Title
+:toc:
+:toc-placement: preamble
+If you choose preamble, the table of contents will be rendered under the preamble but before the first section. If you unset the attribute instead, you will need to place the table of contents in the document manually using the toc::[] block macro.
+
+= Document Title
+:toc:
+:toc-placement!:
+
 toc::[]
 
 ## Running the UICRFillerTool
