@@ -1,3 +1,10 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
+# Table of Contents
+toc::[]
+
 ## Running the UICRFillerTool
 
 run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
