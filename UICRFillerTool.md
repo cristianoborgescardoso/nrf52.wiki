@@ -1,7 +1,13 @@
 
+## Runnig the UICRFillerTool
 
+## Searching the file devices.xml
 
-## Log: 
+## Configuring the devices on GPIO ports
+
+## Flashing Board
+
+Log Example: 
 
 ```
 Encoding devices configuration...
