@@ -4,8 +4,9 @@ run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf5
 ```sh
 $ java -jar release/UICRFillerTool.jar
 ```
-
 ## Searching the file devices.xml
+
+[[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_1.PNG|alt=octocat]]
 
 ## Configuring the devices on GPIO ports
 
