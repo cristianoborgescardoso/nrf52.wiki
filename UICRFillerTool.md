@@ -1,5 +1,9 @@
-
 ## Runnig the UICRFillerTool
+
+run the file UICRFillerTool.jar
+```sh
+$ java -jar release/UICRFillerTool.jar
+```
 
 ## Searching the file devices.xml
 
