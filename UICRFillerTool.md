@@ -16,7 +16,7 @@ $ java -jar release/UICRFillerTool.jar
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_4.PNG|alt=octocat]]
 
-## Visualising the board
+## Visualising GPIO ports
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_5.PNG|alt=octocat]]
 
