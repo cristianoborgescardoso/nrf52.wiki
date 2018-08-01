@@ -16,6 +16,7 @@ The **UICRFillerTool** require the file [devices.xml](https://github.com/cristia
 ## Opening the file [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
 
 To open the file [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml), just click on the button **Open**, so **xml** file will be loaded, the **UICRFillerTool** will be configurated, and the comboboxes will be shown.
+
 Each combobox correspond to a GPIO port on the NRF52 SDK.
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_3.PNG|alt=octocat]]
