@@ -7,7 +7,9 @@ To run the **UICRFIllerTool**, just run the following command line in a terminal
 ```sh
 $ java -jar release/UICRFillerTool.jar
 ```
-## Searching the file devices.xml
+## Searching the file [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
+
+The **UICRFillerTool** require the file [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml) to be configurated. You have to specify the path of that file, to do it click at the button **search**, browse and select that file.
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_2.PNG|alt=octocat]]
 
