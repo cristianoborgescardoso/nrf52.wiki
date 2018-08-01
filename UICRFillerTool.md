@@ -1,6 +1,9 @@
-## Runnig the UICRFillerTool
+## Running the UICRFillerTool
 
 run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
+
+To run the **UICRFIllerTool**, just run the following command line in a terminal, or Cygwin on Windows:
+
 ```sh
 $ java -jar release/UICRFillerTool.jar
 ```
