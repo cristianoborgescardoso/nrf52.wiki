@@ -12,6 +12,4 @@ To add, delete or edit a sensor description, just add, delete or edit a <device>
 
 **NOTE:** Only the fields **id** and **ioClass** from **devices.xml**, and consequently used by UICRFillerTool, will be parsed and written in the UICR. The fields name and description are used only to make easier the edition of the GPIO ports. The application flashed on the NRF52 boards will **match** the id and **ioClass** written in UICR with the **struct device** field, described in the **devices.h** file, with the same id. That means the fields name and description used by the application, actually are the ones described in the **device.h** file.
 
-**NOTE** YOU SHOULD MAKE THE SAME CHANGES IN devices.h
-
 ## Editing devices.h
