@@ -1,3 +1,10 @@
+## Downloads:
+
+The following files are required to run the UICRFillerTool:
+
+* [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
+* [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
+
 ## Introduction
 
 The [UICRFillerTool](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar) is a tool, implemented in Java, to fill, or set, information about the devices, usually sensors and relays, connected to an NRF52 SDK or NRF52832 board. 
@@ -13,8 +20,6 @@ This tool was developed using the NetBeans 8.2 and JDK 8 on Windows OS, to keep 
 The reason to use the Windows OS is that there are too many tools used to program, configure and profiling the NRF52 boards are avaliable to Windows OS, acctually, by my experience in Widows is fast to start the development on that boards. I tryed many times using Ubunt, but some problems that I faced make me forget that idea.
 
 ## Running the UICRFillerTool
-
-run the file 
 
 To run the [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar), just run the following command line in the terminal or in the Cygwin on Windows:
 
