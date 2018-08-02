@@ -54,5 +54,7 @@ Performing the previous steps, it means, changing the xml structure, generating 
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
 
-Performing the previous steeps sucessfully a new [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar) will be created on the [release](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release)folder.
+Performing the previous steeps sucessfully a new [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar) will be created on the [release](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release) folder.
+
+To know how to use the UICRFillerTool go to: [[UICRFillerTool]]
 
