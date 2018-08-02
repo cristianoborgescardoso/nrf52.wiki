@@ -52,11 +52,12 @@ There is an image of the NRF52 SDK, in a resizeable area located right side of t
 
 ## Flashing Board
 
-To flash the board just l**eft-click** in the button **Flash Board**. Doing that:
+To flash the board just **left-click** in the button **Flash Board**. Doing that the UICRFillerTool will:
 
-1. The data configurated in the comboboxes will be parsed and written in the UICR. 
-2. The UICR will be re-read, just to confirm if the data was written properly. 
-3. All commands will be written in a file named **writeUICR.sh** located in the **same** directory of UICRFillerTool. So if you want to keep this file, rename or copy it to a new directory, otherwise, it will be rewritten next time you pressed the button **Flash Board**.
+1. Erase the entire UICR area.
+2. The data configurated in the comboboxes will be parsed and written in the UICR. 
+3. The UICR will be re-read, just to confirm if the data was written properly. 
+4. All commands will be written in a file named **writeUICR.sh** located in the **same** directory of UICRFillerTool. So if you want to keep this file, rename or copy it to a new directory, otherwise, it will be rewritten next time you pressed the button **Flash Board**.
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/UICRFillerTool_6.PNG|alt=octocat]]
 
