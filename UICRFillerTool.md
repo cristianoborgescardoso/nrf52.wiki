@@ -1,6 +1,6 @@
 ## Downloads:
 
-The following files are required to run the UICRFillerTool:
+The following files are required to run the UICRFillerTool
 
 * [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
 * [devices.xml](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/devices.xml)
