@@ -14,9 +14,9 @@ The reason to use the Windows OS is that there are too many tools used to progra
 
 ## Running the UICRFillerTool
 
-run the file [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar)
+run the file 
 
-To run the **UICRFIllerTool**, just run the following command line in a terminal, or Cygwin on Windows:
+To run the [UICRFillerTool.jar](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/release/UICRFillerTool.jar), just run the following command line in the terminal or in the Cygwin on Windows:
 
 ```sh
 $ java -jar release/UICRFillerTool.jar
