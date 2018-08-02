@@ -43,13 +43,13 @@ This script will
 
 ## Editing the project on NetBeansIDE
 
-Performing the previous steps, it means, changing the xml structure, generating new Java files and copping them to the src
+Performing the previous steps, it means, changing the xml structure, generating new Java files and copping them to the src, will result in a collateral effect, the project will no longer work. Some editing in the source code will be necessary if you want an overview about the project feel free to contact me at cristianoborgescardoso@gmail.com.
 
 ## Generating a new release version
 
 1. Open the project UICRFillerTool on NetBeans8.2;
 2. In left side, browse through the **Files** tab;
-3. Right click in on '**build.xml**' file.
+3. Right-click in on '**build.xml**' file.
 4. Select **RunTarget>Other Targets>package-for-release**. As shown in the image below:
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
