@@ -47,7 +47,10 @@ Performing the previous steps, it means, changing the xml structure, generating 
 
 ## Generating a new release version
 
-4. (i)Open the project UICRFillerTool on NetBeans8.2, in left side, (ii)browse through the Files tab, (iii)right click in on 'build.xml' file, (iv) RunTarget>Other Targets>package-for-release. As shown in the image below:
+1. Open the project UICRFillerTool on NetBeans8.2;
+2. In left side, browse through the **Files** tab;
+3. Right click in on '**build.xml**' file.
+4. Select **RunTarget>Other Targets>package-for-release**. As shown in the image below:
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
 
