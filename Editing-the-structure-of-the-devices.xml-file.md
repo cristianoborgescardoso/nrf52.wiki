@@ -38,7 +38,7 @@ To do it just run the script[generateNewJavaClasses.sh](https://github.com/crist
 This script will
 1. Generate a new xsd file from the XML file
 2. Generate new Java classes from the xsd file
-3. Override the toString method in the [DeviceXml.java](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/xml/DeviceXml.class) class
+3. Override the toString method in the [DeviceXml.java](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/xml/DeviceXml.java) class
 
 3. Recompile the project
 4. (i)Open the project UICRFillerTool on NetBeans8.2, in left side, (ii)browse through the Files tab, (iii)right click in on 'build.xml' file, (iv) RunTarget>Other Targets>package-for-release. As shown in the image below:
