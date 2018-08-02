@@ -36,11 +36,17 @@ To do it just run the script[generateNewJavaClasses.sh](https://github.com/crist
 ```
 
 This script will
-1. Generate a new xsd file from the XML file
-2. Generate new Java classes from the xsd file
-3. Override the toString method in the [DeviceXml.java](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/xml/DeviceXml.java) class
+1. Generate a new **xsd** file from the **XML** file
+2. Generate new **Java** classes from the **xsd** file
+3. Override the **toString** method in the [DeviceXml.java](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/xmlParser/xml/DeviceXml.java) class. This is necessary because the object DeviceXml is added to the combobox and the toString method defines wich String will be displayed in the comobox label.
+4. Copy the new classes to the  [source](https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/src) path of the project.
 
-3. Recompile the project
+## Editing the project on NetBeansIDE
+
+Performing the previous steps, it means, changing the xml structure, generating new Java files and copping them to the src
+
+## Generating a new release version
+
 4. (i)Open the project UICRFillerTool on NetBeans8.2, in left side, (ii)browse through the Files tab, (iii)right click in on 'build.xml' file, (iv) RunTarget>Other Targets>package-for-release. As shown in the image below:
 
 [[https://github.com/cristianoborgescardoso/nrf52/blob/master/nRF5_SDK_14.2.0_17b948a/UICRFillerTool/images/package-for-release.png|alt=octocat]]
