@@ -3,8 +3,11 @@
 ### Wiki Content
 
 * [[Building your setup]]
-* [[GPIO pin mapping]]
 * [[Editing the structure of the devices.xml file]]
+* [[GPIO pin mapping]]
+* [[How to add new sensor description]]
+* [[UART]]
+* [[UICRFillerTool]]
 * [[Write and read data at UICR]]
 
 ### Tutoriais:
