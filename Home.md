@@ -4,6 +4,7 @@
 
 * [[Building your setup]]
 * [[GPIO pin mapping]]
+* [[Editing the structure of the devices.xml file]]
 * [[Write and read data at UICR]]
 
 ### Tutoriais:
